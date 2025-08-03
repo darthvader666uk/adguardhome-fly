@@ -1,5 +1,5 @@
 app = "adguardhome-fly"
-primary_region = "lhr"
+primary_region = "ams"
 
 [build]
   dockerfile = "Dockerfile"
