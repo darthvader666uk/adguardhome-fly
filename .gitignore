@@ -1,0 +1,12 @@
+node_modules
+vendor
+.DS_Store
+.vscode
+logs/*
+*.Identifier
+.codegpt
+*.bak
+.codegpt
+.env
+composer.lock
+package.json

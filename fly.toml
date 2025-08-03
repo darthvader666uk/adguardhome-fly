@@ -1,0 +1,30 @@
+app = "adguardhome-fly"
+primary_region = "lhr"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[experimental]
+  allowed_public_ports = [443, 3000]
+  auto_rollback = true
+
+[[services]]
+  internal_port = 443
+  protocol = "tcp"
+  [services.concurrency]
+    hard_limit = 25
+    soft_limit = 20
+    type = "connections"
+  [[services.ports]]
+    port = 443
+    handlers = ["tls", "http"]
+  [[services.tcp_checks]]
+    interval = 10000
+    timeout = 2000
+
+[[services]]
+  internal_port = 3000
+  protocol = "tcp"
+  [[services.ports]]
+    port = 3000
+    handlers = ["http"]
