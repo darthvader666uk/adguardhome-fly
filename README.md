@@ -58,3 +58,5 @@ Easily deploy AdGuard Home as a remote backup DNS (DoH/DoT) server using Fly.ioâ
 
 - [AdGuard Home Docs](https://github.com/AdguardTeam/AdGuardHome/wiki)
 - [Fly.io Docs](https://fly.io/docs/)
+
+<a href="https://www.buymeacoffee.com/darthvader666uk" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" style="height: 51px !important;width: 217px !important;" ></a>
